@@ -30,7 +30,7 @@
         <li>🚀 Built and deployed <b>3 live AI projects</b> — StyleSense AI, Resume Roaster, and TripCraft</li>
         <li>🌱 Currently exploring <b>Generative AI, LLM applications, Prompt Engineering, and System Design</b></li>
         <li>💼 Open to <b>entry-level SDE, Full-Stack, and Web Development roles</b> — available to join immediately</li>
-        <li>💌 Reach me at <b>shiprasonal123456@gmail.com</b></li>
+        <li>💌 Reach me at <a href="mailto:shiprasonal123456@gmail.com"><b>shiprasonal123456@gmail.com</b></a></li>
         <li>⚡ I enjoy turning ideas into polished, real-world products that people can actually use.</li>
       </ul>
     </td>
@@ -56,6 +56,23 @@
 # 🚀 Featured Projects
 
 - 🌐 **Portfolio:** [https://shipra-sonal.b12sites.com/](https://shipra-sonal.b12sites.com/)
+
+- 👗 **StyleSense AI — AI Fashion Stylist**  
+  Animated Virtual Mirror, Color Harmony Wheel with WCAG contrast, Color Match Engine, Stylist Chat, Moodboard PNG export.  
+  **Stack:** React, Node.js, Express, Tailwind, Groq API, Framer Motion, html2canvas  
+  [🌐 Live Demo](https://stylesense-ai-sepia.vercel.app/) · [GitHub](https://github.com/shiprasonal/stylesense-ai)
+
+- 🔥 **Resume Roaster — AI Resume Analyzer**  
+  ATS score out of 100, matched/missing keywords, Mild/Savage roast, bullet rewrites, AI-graded Skill Verification Test, improved resume PDF download.  
+  **Stack:** React, Node.js, Express, Tailwind, Gemini API, pdf.js, jsPDF  
+  [🌐 Live Demo](https://resume-roaster-ecru.vercel.app) · [GitHub](https://github.com/shiprasonal/resume-roaster)
+
+- ✈️ **TripCraft — AI Trip Planner**  
+  Day-wise itinerary, weather-aware packing list, INR budget estimate, local rules & phrases, checklist with progress, Copy/Print/PDF export.  
+  **Stack:** React, Node.js, Express, Tailwind, Gemini API, localStorage  
+  [🌐 Live Demo](https://tripcraft-ai-drab.vercel.app) · [GitHub](https://github.com/shiprasonal/tripcraft)
+
+---
 
 # 🛠️ Tech Stack
 
