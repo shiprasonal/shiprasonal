@@ -46,23 +46,6 @@
 
 - 🌐 **Portfolio:** [https://shipra-sonal.b12sites.com/](https://shipra-sonal.b12sites.com/)
 
-- 👗 **StyleSense AI — AI Fashion Stylist**  
-  Animated Virtual Mirror, Color Harmony Wheel with WCAG contrast, Color Match Engine, Stylist Chat, Moodboard PNG export.  
-  **Stack:** React, Node.js, Express, Tailwind, Groq API, Framer Motion, html2canvas  
-  [🌐 Live Demo](https://stylesense-ai-sepia.vercel.app/) · [GitHub](https://github.com/shiprasonal/stylesense-ai)
-
-- 🔥 **Resume Roaster — AI Resume Analyzer**  
-  ATS score out of 100, matched/missing keywords, Mild/Savage roast, bullet rewrites, AI-graded Skill Verification Test, improved resume PDF download.  
-  **Stack:** React, Node.js, Express, Tailwind, Gemini API, pdf.js, jsPDF  
-  [🌐 Live Demo](https://resume-roaster-ecru.vercel.app) · [GitHub](https://github.com/shiprasonal/resume-roaster)
-
-- ✈️ **TripCraft — AI Trip Planner**  
-  Day-wise itinerary, weather-aware packing list, INR budget estimate, local rules & phrases, checklist with progress, Copy/Print/PDF export.  
-  **Stack:** React, Node.js, Express, Tailwind, Gemini API, localStorage  
-  [🌐 Live Demo](https://tripcraft-ai-drab.vercel.app) · [GitHub](https://github.com/shiprasonal/tripcraft)
-
----
-
 ### 🛠️ Tech Stack
 
 **Frontend**  
