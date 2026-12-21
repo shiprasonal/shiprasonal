@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Shipra Sonal</h1>
+<h1 align="center" style="font-size: 3em;">Hi 👋, I'm Shipra Sonal</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express;AI+Integration+(Gemini+%26+Groq);Open+to+SDE+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express;AI+Integration+(Gemini+%26+Groq);Open+to+SDE+Roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shiprasonal&label=Profile%20views&color=FF6B9D&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=shiprasonal&label=Profile%20views&color=FF6B9D&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
@@ -18,20 +18,31 @@
 
 ---
 
-## 🧑‍💻 About Me
+# 🧑‍💻 About Me
 
-- 🎓 **B.E. Computer Science & Engineering** graduate — KNS Institute of Technology, Bengaluru (2026, CGPA 7.5)
-- 💻 **Full-Stack Developer** passionate about building responsive, user-friendly web applications and AI-powered tools
-- 🧠 Skilled in **React.js, JavaScript, Node.js, Express, Tailwind CSS, SQL, Python** and **AI API integrations (Gemini & Groq)**
-- 🚀 Built and deployed **3 live AI projects** — StyleSense AI, Resume Roaster, and TripCraft
-- 🌱 Currently exploring **Generative AI, LLM applications, Prompt Engineering, and System Design**
-- 💼 Open to **entry-level SDE, Full-Stack, and Web Development roles** — available to join immediately
-- 💌 Reach me at **shiprasonal123456@gmail.com**
-- ⚡ I enjoy turning ideas into polished, real-world products that people can actually use.
+<table>
+  <tr>
+    <td valign="top" width="55%">
+      <ul>
+        <li>🎓 <b>B.E. Computer Science & Engineering</b> graduate — KNS Institute of Technology, Bengaluru (2026, CGPA 7.5)</li>
+        <li>💻 <b>Full-Stack Developer</b> passionate about building responsive, user-friendly web applications and AI-powered tools</li>
+        <li>🧠 Skilled in <b>React.js, JavaScript, Node.js, Express, Tailwind CSS, SQL, Python</b> and <b>AI API integrations (Gemini & Groq)</b></li>
+        <li>🚀 Built and deployed <b>3 live AI projects</b> — StyleSense AI, Resume Roaster, and TripCraft</li>
+        <li>🌱 Currently exploring <b>Generative AI, LLM applications, Prompt Engineering, and System Design</b></li>
+        <li>💼 Open to <b>entry-level SDE, Full-Stack, and Web Development roles</b> — available to join immediately</li>
+        <li>💌 Reach me at <b>shiprasonal123456@gmail.com</b></li>
+        <li>⚡ I enjoy turning ideas into polished, real-world products that people can actually use.</li>
+      </ul>
+    </td>
+    <td valign="top" width="45%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiprasonal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎯 Currently Focused On
+# 🎯 Currently Focused On
 
 - 🤖 AI Engineering & LLM Applications
 - ⚛️ React.js & Modern Frontend
@@ -42,7 +53,7 @@
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
 - 🌐 **Portfolio:** [https://shipra-sonal.b12sites.com/](https://shipra-sonal.b12sites.com/)
 
@@ -63,46 +74,35 @@
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <b>⚛️ Frontend</b><br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /><br/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b>🔧 Backend</b><br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b>🤖 AI & Tools</b><br/><br/>
-      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
-      <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=lightning&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b>💻 Languages</b><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-</table>
+### ⚛️ Frontend
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+
+### 🔧 Backend
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+### 🤖 AI & Tools
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=lightning&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+
+### 💻 Languages
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 
 ---
 
-## 💼 Experience
+# 💼 Experience
 
 <table>
   <tr>
@@ -126,26 +126,22 @@
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shiprasonal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiprasonal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shiprasonal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shiprasonal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shiprasonal&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170" />
 </p>
 
 ---
 
-## 💡 Quote I Live By
+# 💡 Quote I Live By
 
 > *"Build things that solve real problems. Keep learning. Keep shipping."* 🚀
 
 ---
 
-## 🤝 Connect With Me
+# 🤝 Connect With Me
 
 <p align="center">
   <a href="https://shipra-sonal.b12sites.com/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit-FF6B9D?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
