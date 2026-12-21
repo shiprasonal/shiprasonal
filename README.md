@@ -18,7 +18,7 @@
 
 ---
 
-### 👩‍💻 About Me
+<h2>👩‍💻 About Me</h2>
 
 - 🎓 **B.E. Computer Science & Engineering** graduate — KNS Institute of Technology, Bengaluru (2026, CGPA 7.5)
 - 💻 **Full-Stack Developer** passionate about building responsive, user-friendly web applications and AI-powered tools
@@ -31,7 +31,7 @@
 
 ---
 
-### 🎯 Currently Focused On
+<h2>🎯 Currently Focused On</h2>
 
 - 🤖 AI Engineering & LLM Applications
 - ⚛️ React.js & Modern Frontend
@@ -42,11 +42,11 @@
 
 ---
 
-### 🚀 Featured Projects
+<h2>🚀 Featured Projects</h2>
 
 - 🌐 **Portfolio:** [https://shipra-sonal.b12sites.com/](https://shipra-sonal.b12sites.com/)
 
-### 🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -74,15 +74,31 @@
 
 ---
 
-### 💼 Experience
+<h2>💼 Experience</h2>
 
-- **MERN Stack Developer Intern** — Dyashin Technosoft (Remote) · Jul 2025 – Oct 2025
-- **Android App Developer Intern** — MindMatrix (Remote) · Feb 2026 – May 2026
-- **Web Developer Intern** — Oasis Infobyte (Remote) · Sep 2026 – Nov 2026
+<table>
+  <tr>
+    <td>💼</td>
+    <td><b>MERN Stack Developer Intern</b><br/><i>Dyashin Technosoft · Remote</i></td>
+    <td align="right"><code>Jul 2025 – Oct 2025</code></td>
+  </tr>
+  <tr>
+    <td>📱</td>
+    <td><b>Android App Developer Intern</b><br/><i>MindMatrix · Remote</i></td>
+    <td align="right"><code>Feb 2026 – May 2026</code></td>
+  </tr>
+  <tr>
+    <td>🌐</td>
+    <td><b>Web Developer Intern</b><br/><i>Oasis Infobyte · Remote</i></td>
+    <td align="right"><code>Sep 2026 – Nov 2026</code></td>
+  </tr>
+</table>
+
+> 🚀 *Three internships across Full-Stack, Android, and Web Development — learning by building, debugging, and shipping real work.*
 
 ---
 
-### 📊 GitHub Stats
+<h2>📊 GitHub Stats</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shiprasonal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="150" />
@@ -95,13 +111,13 @@
 
 ---
 
-### 💡 Quote I Live By
+<h2>💡 Quote I Live By</h2>
 
 > *"Build things that solve real problems. Keep learning. Keep shipping."* 🚀
 
 ---
 
-### 🤝 Connect With Me
+<h2>🤝 Connect With Me</h2>
 
 <p align="center">
   <a href="https://shipra-sonal.b12sites.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF6B9D?style=flat-square&logo=google-chrome&logoColor=white" /></a>
